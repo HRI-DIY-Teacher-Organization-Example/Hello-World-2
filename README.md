@@ -1,2 +1,2 @@
 # Hello-World
-This is the base repository for Student Guide #1
+This is an example repository.
